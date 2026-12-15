@@ -1,0 +1,14 @@
+# Sketch Projector
+
+> A photo-to-outline tracing companion for iOS and Android: it turns a photo into a clean outline and helps you trace it on real paper.
+
+## Pages
+
+- [Home](https://mhqurashi-apps.github.io/public/): The app, in one page.
+- [Privacy Policy](https://mhqurashi-apps.github.io/public/privacy.html): What the app collects, which is nothing.
+- [Support](https://mhqurashi-apps.github.io/public/support.html): How to reach a person, and what to bring.
+
+## The app
+
+- Name: Sketch Projector
+- Support: mhqurashi.apps+support@gmail.com
