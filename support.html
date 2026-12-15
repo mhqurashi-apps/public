@@ -3,56 +3,69 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Support — MHQurashi Apps</title>
-<meta name="description" content="Support for Sketch Projector, Lofi Shell and other MHQurashi Apps.">
+<title>Support &middot; Sketch Projector</title>
+<meta name="description" content="Support for Sketch Projector: the camera and photo permissions, the Pro purchase and how to restore it, and what happens to your projects when the app is uninstalled.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo2:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --ink: #17171a;
-    --muted: #6e6862;
-    --cream: #f6f1e8;
-    --paper: #fffcf7;
-    --line: #e7dccd;
-    --teal: #1e6c60;
+    --canvas: #FBFAF5;
+    --surface: #FFFFFF;
+    --ink: #1B1F2A;
+    --muted: #5A6273;
+    --hairline: #E4E1D8;
+    --sea: #141B2D;
+    --raised: #1C2540;
+    --accent: #C9530A;
+    --signal: #F97218;
   }
   * { box-sizing: border-box; }
   body {
     margin: 0;
     padding: 40px 20px 72px;
-    background: var(--cream);
+    background: var(--canvas);
     color: var(--ink);
-    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font: 17px/1.68 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   }
   main { max-width: 720px; margin: 0 auto; }
-  h1 { font-size: 2.1rem; line-height: 1.15; margin: 0 0 4px; letter-spacing: -.02em; }
-  h2 { font-size: 1.2rem; margin: 36px 0 8px; letter-spacing: -.01em; }
-  h3 { font-size: 1rem; margin: 20px 0 4px; }
-  p { margin: 0 0 14px; }
-  .updated { color: var(--muted); font-size: .92rem; margin-bottom: 8px; }
-  .card {
-    background: var(--paper);
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    padding: 18px 20px;
-    margin: 22px 0 8px;
+  h1, h2 { font-family: Baloo2, "Trebuchet MS", Georgia, serif; font-weight: 700; letter-spacing: -.01em; }
+  h1 { font-size: 2.6rem; line-height: 1.1; margin: 0 0 6px; }
+  h2 { font-size: 1.35rem; margin: 38px 0 10px; }
+  h3 { font-size: 1rem; margin: 22px 0 4px; }
+  p { margin: 0 0 15px; }
+  .updated { color: var(--muted); font-size: .92rem; margin-bottom: 8px; letter-spacing: .01em; }
+  .lede {
+    background: var(--surface);
+    border: 1px solid var(--hairline);
+    border-radius: 10px;
+    padding: 20px 22px;
+    margin: 26px 0 10px;
   }
-  .card strong { color: var(--teal); }
+  .lede strong { color: var(--accent); }
   .app {
-    background: var(--paper);
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    padding: 18px 20px;
+    background: var(--sea);
+    color: #FBFAF5;
+    border-radius: 14px;
+    padding: 22px 24px;
     margin: 18px 0;
   }
-  .app h3 { margin-top: 0; }
+  .app h3 { margin-top: 0; color: var(--signal); }
+  .app a { color: #FBFAF5; }
   .app p:last-child, .app ul:last-child { margin-bottom: 0; }
-  ul { margin: 0 0 14px; padding-left: 22px; }
-  li { margin-bottom: 7px; }
-  code { background: #efe7da; padding: 2px 6px; border-radius: 6px; font-size: .92em; }
-  a { color: var(--teal); }
+  ul { margin: 0 0 15px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  code { background: #F0EEE6; padding: 2px 6px; border-radius: 4px; font-size: .92em; }
+  a { color: var(--accent); }
+  .table-wrap { overflow-x: auto; margin: 6px 0 18px; }
+  table { width: 100%; border-collapse: collapse; font-size: .97rem; min-width: 520px; }
+  th, td { text-align: left; vertical-align: top; padding: 9px 10px 9px 0; border-bottom: 1px solid var(--hairline); }
+  th { color: var(--muted); font-weight: 500; font-size: .82rem; text-transform: uppercase; letter-spacing: .06em; }
+  td:first-child { white-space: nowrap; }
   .tail {
-    margin-top: 40px;
+    margin-top: 44px;
     padding-top: 20px;
-    border-top: 1px solid var(--line);
+    border-top: 1px solid var(--hairline);
     color: var(--muted);
     font-size: .95rem;
   }
@@ -61,80 +74,49 @@
 <body>
 <main>
   <h1>Support</h1>
-  <p class="updated">MHQurashi Apps &middot; Sketch Projector, Lofi Shell and
-  future apps</p>
+  <p class="updated">Sketch Projector &middot; a tracing companion for iOS and
+  Android</p>
 
-  <div class="card">
-    <p><strong>Something not working?</strong> Tell us what happened and we will
-    help. Include the app name and version from the store or Settings.</p>
+  <div class="lede">
+    <p><strong>Something not working?</strong> Tell us what happened and we
+    will help. Include the app name and version from the store or from
+    Settings, and we can answer without asking for them again.</p>
   </div>
 
   <h2>Get in touch</h2>
-  <p>Email: <a href="mailto:mhqurashi.apps+support@gmail.com">mhqurashi.apps+support@gmail.com</a><br>
-  Lofi Shell issues: <a href="https://github.com/MHQurashi/lofi-shell/issues">github.com/MHQurashi/lofi-shell/issues</a></p>
+  <p>Email: <a href="mailto:mhqurashi.apps+support@gmail.com">mhqurashi.apps+support@gmail.com</a></p>
 
   <h2>It helps to know</h2>
   <ul>
-    <li>The app name, version and your device model.</li>
+    <li>The app name, the version and your device model.</li>
     <li>Which screen or flow you were in.</li>
     <li>What you expected, and what happened instead.</li>
-    <li>Any error text, plus a screenshot if you can take one.</li>
+    <li>Any error text, and a screenshot if you can take one.</li>
   </ul>
 
-  <h2>Sketch Projector</h2>
   <div class="app">
     <h3>The camera or photos</h3>
-    <p>The camera is used only for live tracing. Photos are read only when you
-    pick one and are processed on the device. If permission was denied, open
-    Settings → Sketch Projector and allow Camera or Photos.</p>
-    <h3>Pro purchase</h3>
+    <p>The camera is used only while you trace, and to photograph your
+    finished drawing. Photos are read only when you pick one. Both are
+    processed on your device. If a permission was denied, open Settings
+    &rarr; Sketch Projector and allow Camera or Photos.</p>
+    <h3>The Pro unlock</h3>
     <p>Pro is a one-time unlock handled by the App Store or Google Play. Use
-    <strong>Restore purchases</strong> on the paywall or in Settings. If it still
-    does not unlock, send us the store receipt email; do not send your Apple ID
-    password.</p>
-    <h3>Projects</h3>
-    <p>Projects are stored on the device. Reinstalling the app removes them, so
-    keep the drawings you care about.</p>
-  </div>
-
-  <h2>Lofi Shell</h2>
-  <div class="app">
-    <h3>Connecting</h3>
-    <p>Open <strong>Hosts</strong>, tap <strong>Add host</strong>, then enter the
-    address, user and port (22 by default). Choose a password or private key.
-    The first connection asks you to trust the host key; check the fingerprint
-    with your server administrator before accepting.</p>
-    <h3>Mosh</h3>
-    <p>Mosh needs <code>mosh-server</code> on the remote host. If it is missing,
-    use SSH or install the <code>mosh</code> package. Mosh survives network
-    changes but not app suspension.</p>
-    <h3>Keys and errors</h3>
-    <p>Passwords and keys are stored in the iOS Keychain. Error banners have a
-    <strong>Details</strong> action with the full message and a Copy button; send
-    us that text if you need help.</p>
-    <h3>SFTP and AI</h3>
-    <p>Open a session and choose <strong>Files (SFTP)</strong>. Servers without
-    SFTP fall back to shell commands. AI is optional and uses the endpoint and
-    key you enter; no prompt is sent until you ask a question.</p>
-    <h3>Pro and purchases</h3>
-    <p>The app is free and sells a Pro tier: a one-time purchase or a yearly
-    subscription. The price shown in the app comes from the store. Pro unlocks
-    the server monitor, log tail, Git panel, port forwards and SOCKS5, the code
-    editor and the AI assistant, unlimited hosts and snippets, and Android Local
-    Linux.</p>
-    <p>If you reinstall or change device, open <strong>Settings &rarr; Lofi Shell
-    Pro &rarr; Restore purchases</strong> and sign in with the store account you
-    bought with. A yearly plan renews until you cancel it in your store
-    account; you keep Pro until the period ends. Refunds are handled by the
-    store.</p>
+    <strong>Restore purchases</strong> on the paywall or in Settings. If it
+    still does not unlock, send us the receipt email the store gave you; do
+    not send your Apple ID password.</p>
+    <h3>Your projects</h3>
+    <p>Projects are stored on the device. Uninstalling the app removes them,
+    so keep a copy of the drawings you care about.</p>
   </div>
 
   <h2>Privacy</h2>
-  <p>Our apps have no account, no analytics and no backend. Read the
+  <p>Sketch Projector has no account, no analytics and no backend. Read the
   <a href="privacy.html">privacy policy</a>.</p>
 
   <div class="tail">
-    <p>MHQurashi Apps &middot; <a href="privacy.html">Privacy</a></p>
+    <p>Sketch Projector &middot; <a href="privacy.html">Privacy</a> &middot;
+    <a href="index.html">Home</a></p>
   </div>
 </main>
 </body>

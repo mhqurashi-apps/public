@@ -3,57 +3,69 @@
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Privacy Policy — MHQurashi Apps</title>
-<meta name="description" content="How MHQurashi Apps handles data across Sketch Projector, Lofi Shell and future apps.">
+<title>Privacy Policy &middot; Sketch Projector</title>
+<meta name="description" content="How Sketch Projector handles data: nothing is collected, nothing is shared, nothing is tracked, and the only thing that leaves the phone is the one purchase the store handles.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Baloo2:wght@600;700&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
 <style>
   :root {
-    --ink: #17171a;
-    --muted: #6e6862;
-    --cream: #f6f1e8;
-    --paper: #fffcf7;
-    --line: #e7dccd;
-    --teal: #1e6c60;
-    --lime: #4f7a22;
+    --canvas: #FBFAF5;
+    --surface: #FFFFFF;
+    --ink: #1B1F2A;
+    --muted: #5A6273;
+    --hairline: #E4E1D8;
+    --sea: #141B2D;
+    --raised: #1C2540;
+    --accent: #C9530A;
+    --signal: #F97218;
   }
   * { box-sizing: border-box; }
   body {
     margin: 0;
     padding: 40px 20px 72px;
-    background: var(--cream);
+    background: var(--canvas);
     color: var(--ink);
-    font: 17px/1.65 -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    font: 17px/1.68 Inter, -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   }
   main { max-width: 720px; margin: 0 auto; }
-  h1 { font-size: 2.1rem; line-height: 1.15; margin: 0 0 4px; letter-spacing: -.02em; }
-  h2 { font-size: 1.2rem; margin: 36px 0 8px; letter-spacing: -.01em; }
-  h3 { font-size: 1rem; margin: 20px 0 4px; }
-  p { margin: 0 0 14px; }
-  .updated { color: var(--muted); font-size: .92rem; margin-bottom: 8px; }
+  h1, h2 { font-family: Baloo2, "Trebuchet MS", Georgia, serif; font-weight: 700; letter-spacing: -.01em; }
+  h1 { font-size: 2.6rem; line-height: 1.1; margin: 0 0 6px; }
+  h2 { font-size: 1.35rem; margin: 38px 0 10px; }
+  h3 { font-size: 1rem; margin: 22px 0 4px; }
+  p { margin: 0 0 15px; }
+  .updated { color: var(--muted); font-size: .92rem; margin-bottom: 8px; letter-spacing: .01em; }
   .lede {
-    background: var(--paper);
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    padding: 18px 20px;
-    margin: 22px 0 8px;
+    background: var(--surface);
+    border: 1px solid var(--hairline);
+    border-radius: 10px;
+    padding: 20px 22px;
+    margin: 26px 0 10px;
   }
-  .lede strong { color: var(--teal); }
+  .lede strong { color: var(--accent); }
   .app {
-    background: var(--paper);
-    border: 1px solid var(--line);
-    border-radius: 16px;
-    padding: 18px 20px;
+    background: var(--sea);
+    color: #FBFAF5;
+    border-radius: 14px;
+    padding: 22px 24px;
     margin: 18px 0;
   }
-  .app h3 { margin-top: 0; }
+  .app h3 { margin-top: 0; color: var(--signal); }
+  .app a { color: #FBFAF5; }
   .app p:last-child { margin-bottom: 0; }
-  ul { margin: 0 0 14px; padding-left: 22px; }
-  li { margin-bottom: 7px; }
-  code { background: #efe7da; padding: 2px 6px; border-radius: 6px; font-size: .92em; }
-  a { color: var(--teal); }
+  ul { margin: 0 0 15px; padding-left: 22px; }
+  li { margin-bottom: 8px; }
+  code { background: #F0EEE6; padding: 2px 6px; border-radius: 4px; font-size: .92em; }
+  a { color: var(--accent); }
+  .table-wrap { overflow-x: auto; margin: 6px 0 18px; }
+  table { width: 100%; border-collapse: collapse; font-size: .97rem; min-width: 520px; }
+  th, td { text-align: left; vertical-align: top; padding: 9px 10px 9px 0; border-bottom: 1px solid var(--hairline); }
+  th { color: var(--muted); font-weight: 500; font-size: .82rem; text-transform: uppercase; letter-spacing: .06em; }
+  td:first-child { white-space: nowrap; }
   .tail {
-    margin-top: 40px;
+    margin-top: 44px;
     padding-top: 20px;
-    border-top: 1px solid var(--line);
+    border-top: 1px solid var(--hairline);
     color: var(--muted);
     font-size: .95rem;
   }
@@ -62,89 +74,147 @@
 <body>
 <main>
   <h1>Privacy Policy</h1>
-  <p class="updated">MHQurashi Apps &middot; last updated 13 November 2026</p>
+  <p class="updated">Sketch Projector &middot; last updated 15 December 2026</p>
 
   <div class="lede">
-    <p><strong>The short version.</strong> Our apps are local-first. There is
-    no account, no analytics, no advertising and no backend. Your data stays on
-    your device unless you choose a feature that connects somewhere. This page
-    covers all MHQurashi Apps, with the details that differ by app below.</p>
+    <p><strong>The short version.</strong> Sketch Projector collects no data.
+    Nothing is collected, nothing is shared, and nothing is used for tracking.
+    There is no account, no cloud, no analytics, no crash reporting and no
+    advertising. Your photos, your camera frames and your projects stay on
+    your device. The only thing that leaves the phone is the one purchase the
+    store handles.</p>
   </div>
 
-  <h2>All apps</h2>
-  <ul>
-    <li>No account, no cloud sync, no advertising and no analytics or crash
-      reporting.</li>
-    <li>No data is sold, shared for tracking, or sent to us. We do not operate a
-      backend that receives your content.</li>
-    <li>App settings and content are stored on your device and removed when you
-      delete the app.</li>
-    <li>Purchases, where an app offers one, are handled by Apple or Google. We
-      do not receive your payment details.</li>
-    <li>Notifications are local. There is no push server.</li>
-  </ul>
+  <h2>What the app reads</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>What</th><th>When</th><th>Where it goes</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Camera</td>
+          <td>Only while you trace, and when you photograph your finished drawing.</td>
+          <td>Nowhere. The frames are drawn on the screen and are never recorded or uploaded.</td>
+        </tr>
+        <tr>
+          <td>Photos</td>
+          <td>Only when you pick one to turn into an outline.</td>
+          <td>Nowhere. They are processed on your device and never uploaded.</td>
+        </tr>
+        <tr>
+          <td>Projects</td>
+          <td>When you save a project, and when you delete one.</td>
+          <td>Nowhere. They are files in the app's private storage on your device.</td>
+        </tr>
+        <tr>
+          <td>Settings</td>
+          <td>When you change a setting, and when the app starts.</td>
+          <td>Nowhere. They are kept in the app's own storage on your device.</td>
+        </tr>
+        <tr>
+          <td>The Pro unlock</td>
+          <td>When the app asks the store what it costs, and when you restore a purchase.</td>
+          <td>To the App Store or Google Play, and nowhere else.</td>
+        </tr>
+        <tr>
+          <td>The support mail</td>
+          <td>Only when you tap the row in Settings that writes to us.</td>
+          <td>To mhqurashi.apps+support@gmail.com, as a mail you send.</td>
+        </tr>
+      </tbody>
+    </table>
+  </div>
 
-  <h2 id="sketch-projector">Sketch Projector</h2>
+  <h2>What the app sends</h2>
+  <p>Nothing. There is no backend behind Sketch Projector, no account to
+  register for and no server to send anything to. The only network use is the
+  platform store &mdash; the App Store or Google Play &mdash; for the price of
+  the Pro unlock, for buying it, and for restoring it. We do not see your
+  payment details; the store handles those.</p>
+  <p>A photo of your finished drawing is written to your own photo library
+  only when you ask for it, and an export is shared only when you choose the
+  share button. Either way it goes to the app you picked, on your
+  instruction.</p>
+
   <div class="app">
-    <h3>Photos, camera and projects</h3>
-    <p>Photos are read only when you choose one and are processed on your
-    device. Camera frames are shown on screen while tracing and are never
-    recorded or uploaded. Projects are files in the app's private storage and
-    are removed when you delete the project or uninstall the app. A Pro
-    purchase is a one-time unlock handled by the App Store or Google Play; the
-    app stores only a local flag recording that Pro is unlocked.</p>
+    <h3>What stays on your device</h3>
+    <p>Projects are JSON manifests and PNG files in the app's own storage.
+    Deleting a project deletes its files, and uninstalling the app removes the
+    rest. Android backup is switched off and the iOS documents folder is kept
+    out of iCloud and iTunes backup, so your drawings do not travel to
+    another device behind your back.</p>
+    <p>The Pro unlock is kept as a flag in the app's preferences and in the
+    secure storage of the device. On Apple platforms that is the
+    <strong>iCloud Keychain</strong>, and the unlock is written there so that
+    it follows you to another iPhone on its own: the item is end-to-end
+    encrypted and holds one yes-or-no flag, never your pictures. On Android it
+    is the app's own encrypted preferences, and Google Play carries the
+    entitlement. The store stays the source of truth: the app asks it again
+    when the app opens and when you tap <strong>Restore purchases</strong>.</p>
   </div>
 
-  <h2 id="lofi-shell">Lofi Shell</h2>
-  <div class="app">
-    <h3>Servers and keys</h3>
-    <p>Lofi Shell connects directly to SSH, Mosh, SFTP and Git servers that you
-    configure. Those connections are not routed through us. Hosts, port
-    forwards, snippets, settings, command history (if enabled), session logs
-    and AI history stay on your device. Passwords, private keys and passphrases
-    are stored in the iOS Keychain or Android Keystore. Generated keys are not
-    additionally encrypted by the app.</p>
-    <h3>AI assistant</h3>
-    <p>AI is off unless you add an endpoint and key. When you ask a question,
-    your prompt and, if enabled, recent terminal context are sent to the
-    endpoint you configured. Your provider's privacy policy applies. We never
-    receive that data.</p>
-    <h3>Files and notifications</h3>
-    <p>Files shared into the app are copied to the app cache and deleted after
-    the upload. SFTP transfers go to the server you chose; previews use
-    temporary storage on the device. On iOS, the first connection to a host on
-    your local network asks for local network access. Terminal alerts and
-    monitor thresholds use local notifications.</p>
-    <h3>Purchases</h3>
-    <p>Lofi Shell downloads free and sells a Pro tier through the store. Payments
-    are handled by Apple or Google: we never see your card details or your
-    payment history. The app only learns which product you own and, for the
-    yearly plan, when it renews, and it keeps that on your device.</p>
+  <h2>If you write to us</h2>
+  <p>The app can open a mail to us with the app version, your phone's make and
+  model, the version of Android or iOS, and the language of the app already
+  filled in, so that the answer can be about your phone. The name you have
+  given the phone is deliberately left out of it. Nothing reaches us until you
+  send the mail yourself.</p>
+
+  <h2>The permissions the app asks for</h2>
+  <div class="table-wrap">
+    <table>
+      <thead>
+        <tr><th>Permission</th><th>Why</th></tr>
+      </thead>
+      <tbody>
+        <tr>
+          <td>Camera</td>
+          <td>To show the outline over your paper while you trace, and to photograph your finished drawing. The prompt appears at the moment the trace screen opens.</td>
+        </tr>
+        <tr>
+          <td>Photos, read</td>
+          <td>To pick the picture you want to turn into an outline.</td>
+        </tr>
+        <tr>
+          <td>Photos, add</td>
+          <td>To save an exported outline, a print template, or a photo of your finished drawing into your own library.</td>
+        </tr>
+        <tr>
+          <td>Internet (Android)</td>
+          <td>Play Billing. The app makes no network request of its own; the permission is there for the billing library the store needs.</td>
+        </tr>
+        <tr>
+          <td>Storage, write (Android 29 and older)</td>
+          <td>To save a photo of your drawing into the gallery on the releases that need it. From Android 10 onwards, scoped storage means no permission is needed at all.</td>
+        </tr>
+      </tbody>
+    </table>
   </div>
-
-  <h2>Future apps</h2>
-  <p>New apps follow the same defaults. When one ships with a different data
-  practice, an app-specific section is added here and in the app's store
-  listing before release.</p>
-
-  <h2>Your choices</h2>
-  <p>Delete content in the app, turn off optional features such as command
-  history, logs or AI, or uninstall the app. Because there is no account, there
-  is nothing for us to delete remotely. If an app stores a purchase locally,
-  the store remains the source of truth for that purchase.</p>
+  <p>The app records no sound and no video. The camera is opened with the
+  sound off, and the microphone permission the camera library declares is
+  removed from the app.</p>
 
   <h2>Children</h2>
-  <p>Our apps are general-purpose tools and are not directed to children under
-  13. Sketch Projector is suitable for children with adult supervision; it does
-  not collect their data.</p>
+  <p>Sketch Projector is suitable for children, with or without an adult
+  nearby. It does not collect their data, it has no chat, no advertising, no
+  links out of the app and no purchase without the system's own parental
+  gate.</p>
+
+  <h2>Your choices</h2>
+  <p>Delete a project in the app, or uninstall the app. Because there is no
+  account, there is nothing for us to delete remotely. If you have bought the
+  unlock, the store remains the source of truth for that purchase.</p>
 
   <h2>Changes</h2>
-  <p>If this policy changes, the date above changes and the new text is
-  published here and, where relevant, ships with an app update.</p>
+  <p>If this policy changes, the date above changes with it, and the new text
+  is published here and, where it matters, ships with an update of the app.
+  If the app ever starts collecting something, this page and the store
+  listings say so before the version that does it goes out.</p>
 
   <div class="tail">
     <p>Questions: <a href="mailto:mhqurashi.apps+support@gmail.com">mhqurashi.apps+support@gmail.com</a><br>
-    <a href="support.html">Support</a></p>
+    <a href="support.html">Support</a> &middot; <a href="index.html">Home</a></p>
   </div>
 </main>
 </body>
